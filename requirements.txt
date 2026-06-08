@@ -1,0 +1,9 @@
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+openpyxl>=3.1
+SQLAlchemy>=2.0
+statsmodels>=0.14
+# Optional, for the SDK coding path (not required for the harness path):
+anthropic>=0.40

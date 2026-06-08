@@ -1,0 +1,20 @@
+# No patient data may ever be committed. Ignore all data, caches, and outputs.
+outputs/
+batches/
+coded/
+coded2/
+irr_batches/
+human_irr/
+*.parquet
+*.xlsx
+*.csv
+*.json
+!requirements.json
+data/
+figures/
+__pycache__/
+*.pyc
+.env
+.venv/
+.DS_Store
+*.tmp
